@@ -1,0 +1,382 @@
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <title>MAMUTKA SHOP | Official Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- INTRO -->
+    <div class="intro" id="intro">
+        <div class="intro-lv">LOUIS VUITTON</div>
+        <div class="intro-line"></div>
+        <h1 class="intro-name">
+            <span>M</span><span>A</span><span>M</span>
+            <span>U</span><span>T</span><span>K</span>
+            <span>A</span>
+            <span class="space"></span>
+            <span>S</span><span>H</span><span>O</span><span>P</span>
+        </h1>
+    </div>
+
+    <!-- FALLING BRANDS -->
+    <div id="fallingBrands"></div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="images/logo.png" alt="MAMUTKA SHOP"
+                 onerror="this.style.display='none'">
+            <span>MAMUTKA <b>SHOP</b></span>
+        </a>
+
+        <nav class="navigation">
+            <a href="#home">Главная</a>
+            <a href="#clothes">Одежда</a>
+            <a href="#perfumes">Парфюм</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a class="header-order" href="https://t.me/hhtcZunx" target="_blank">
+            СВЯЗАТЬСЯ ↗
+        </a>
+
+        <button class="menu-button" id="menuButton">☰</button>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Главная</a>
+        <a href="#clothes">Одежда</a>
+        <a href="#perfumes">Парфюм</a>
+        <a href="#contacts">Контакты</a>
+    </div>
+
+    <!-- HERO -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-small">THE NEW GENERATION OF STYLE</div>
+                <h1>MAMUTKA<br><span>SHOP.</span></h1>
+                <p>
+                    Стиль начинается с деталей.<br>
+                    Выбирай то, что подходит именно тебе.
+                </p>
+
+                <a href="#clothes" class="gold-button">
+                    СМОТРЕТЬ КАТАЛОГ <span>↗</span>
+                </a>
+            </div>
+
+            <div class="hero-side">
+                <span>STYLE</span>
+                <span>QUALITY</span>
+                <span>PERFECTION</span>
+            </div>
+
+            <div class="hero-bottom">
+                <span>BISHKEK / KYRGYZSTAN</span>
+                <span>EST. 2026</span>
+            </div>
+        </section>
+
+        <!-- BRAND LINE -->
+        <div class="brand-line">
+            <div class="brand-line-track">
+                <span>PREMIUM STYLE</span><i>✦</i>
+                <span>MAMUTKA SHOP</span><i>✦</i>
+                <span>NEW COLLECTION</span><i>✦</i>
+                <span>PREMIUM STYLE</span><i>✦</i>
+                <span>MAMUTKA SHOP</span><i>✦</i>
+                <span>NEW COLLECTION</span><i>✦</i>
+            </div>
+        </div>
+
+        <!-- CLOTHES -->
+        <section class="catalog-section" id="clothes">
+
+            <div class="section-top">
+                <div>
+                    <div class="section-number">01 / COLLECTION</div>
+                    <h2>ОДЕЖДА<span>.</span></h2>
+                    <p>Подчеркни свой стиль</p>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-btn" data-slider="clothesSlider" data-direction="-1">←</button>
+                    <button class="slider-btn" data-slider="clothesSlider" data-direction="1">→</button>
+                </div>
+            </div>
+
+            <div class="slider-wrapper">
+                <div class="product-slider" id="clothesSlider">
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="images/hoodie1.jpg" alt="Кофта 1">
+                            <div class="image-placeholder">
+                                <span>01</span>
+                                <p>ФОТО КОФТЫ</p>
+                            </div>
+                            <div class="product-tag">CLOTHING</div>
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">COLLECTION / 001</span>
+                            <h3>Кофта №1</h3>
+                            <div class="product-price">1700 <small>сом</small></div>
+                            <button class="order-button"
+                                data-name="Кофта №1"
+                                data-price="1700 сом">
+                                ЗАКАЗАТЬ ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="images/hoodie2.jpg" alt="Кофта 2">
+                            <div class="image-placeholder">
+                                <span>02</span>
+                                <p>ФОТО КОФТЫ</p>
+                            </div>
+                            <div class="product-tag">CLOTHING</div>
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">COLLECTION / 002</span>
+                            <h3>Кофта №2</h3>
+                            <div class="product-price">1700 <small>сом</small></div>
+                            <button class="order-button"
+                                data-name="Кофта №2"
+                                data-price="1700 сом">
+                                ЗАКАЗАТЬ ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="images/belt.jpg" alt="Ремень Valentino">
+                            <div class="image-placeholder">
+                                <span>03</span>
+                                <p>ФОТО РЕМНЯ</p>
+                            </div>
+                            <div class="product-tag">ACCESSORIES</div>
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">VALENTINO</span>
+                            <h3>Ремень Valentino</h3>
+                            <div class="product-price">800 <small>сом</small></div>
+                            <button class="order-button"
+                                data-name="Ремень Valentino"
+                                data-price="800 сом">
+                                ЗАКАЗАТЬ ↗
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <div class="slider-hint">← ПРОКРУЧИВАЙ, ЧТОБЫ УВИДЕТЬ ТОВАРЫ →</div>
+        </section>
+
+        <!-- PERFUMES -->
+        <section class="catalog-section perfume-section" id="perfumes">
+
+            <div class="section-top">
+                <div>
+                    <div class="section-number">02 / FRAGRANCE</div>
+                    <h2>ПАРФЮМ<span>.</span></h2>
+                    <p>Ароматы, которые запоминаются</p>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-btn" data-slider="perfumeSlider" data-direction="-1">←</button>
+                    <button class="slider-btn" data-slider="perfumeSlider" data-direction="1">→</button>
+                </div>
+            </div>
+
+            <div class="slider-wrapper">
+                <div class="product-slider" id="perfumeSlider">
+
+                    <!-- JPG BLUE -->
+                    <article class="product-card perfume-card">
+                        <div class="product-image perfume-image">
+                            <img src="images/jpg-blue.jpg" alt="Jean Paul Gaultier Blue">
+                            <div class="image-placeholder">
+                                <span>01</span>
+                                <p>BLUE BOTTLE</p>
+                            </div>
+                            <div class="product-tag">PERFUME</div>
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">JEAN PAUL GAULTIER</span>
+                            <h3>JPG — Blue</h3>
+
+                            <div class="perfume-prices">
+                                <div><span>Весь флакон</span><strong>2000 сом</strong></div>
+                                <div><span>10 мл</span><strong>250 сом</strong></div>
+                                <div><span>5 мл</span><strong>150 сом</strong></div>
+                                <div><span>3 мл</span><strong>100 сом</strong></div>
+                            </div>
+
+                            <label class="volume-label" for="volume-blue">ВЫБЕРИ ОБЪЁМ</label>
+                            <select class="volume-select" id="volume-blue">
+                                <option value="Весь флакон — 2000 сом">Весь флакон — 2000 сом</option>
+                                <option value="10 мл — 250 сом">10 мл — 250 сом</option>
+                                <option value="5 мл — 150 сом">5 мл — 150 сом</option>
+                                <option value="3 мл — 100 сом">3 мл — 100 сом</option>
+                            </select>
+
+                            <button class="order-button perfume-order"
+                                data-name="Jean Paul Gaultier Blue"
+                                data-select="volume-blue">
+                                ЗАКАЗАТЬ ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- JPG BLACK -->
+                    <article class="product-card perfume-card">
+                        <div class="product-image perfume-image">
+                            <img src="images/jpg-black.jpg" alt="Jean Paul Gaultier Black">
+                            <div class="image-placeholder">
+                                <span>02</span>
+                                <p>BLACK BOTTLE</p>
+                            </div>
+                            <div class="product-tag">PERFUME</div>
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">JEAN PAUL GAULTIER</span>
+                            <h3>JPG — Black</h3>
+
+                            <div class="perfume-prices">
+                                <div><span>Весь флакон</span><strong>2000 сом</strong></div>
+                                <div><span>10 мл</span><strong>250 сом</strong></div>
+                                <div><span>5 мл</span><strong>150 сом</strong></div>
+                                <div><span>3 мл</span><strong>100 сом</strong></div>
+                            </div>
+
+                            <label class="volume-label" for="volume-black">ВЫБЕРИ ОБЪЁМ</label>
+                            <select class="volume-select" id="volume-black">
+                                <option value="Весь флакон — 2000 сом">Весь флакон — 2000 сом</option>
+                                <option value="10 мл — 250 сом">10 мл — 250 сом</option>
+                                <option value="5 мл — 150 сом">5 мл — 150 сом</option>
+                                <option value="3 мл — 100 сом">3 мл — 100 сом</option>
+                            </select>
+
+                            <button class="order-button perfume-order"
+                                data-name="Jean Paul Gaultier Black"
+                                data-select="volume-black">
+                                ЗАКАЗАТЬ ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- LIQUID BRUN -->
+                    <article class="product-card perfume-card">
+                        <div class="product-image perfume-image">
+                            <img src="images/liquid-brun.jpg" alt="Liquid Brun">
+                            <div class="image-placeholder">
+                                <span>03</span>
+                                <p>LIQUID BRUN</p>
+                            </div>
+                            <div class="product-tag">PERFUME</div>
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">LIQUID BRUN</span>
+                            <h3>Liquid Brun</h3>
+
+                            <div class="perfume-prices">
+                                <div><span>Весь флакон</span><strong>2000 сом</strong></div>
+                                <div><span>10 мл</span><strong>250 сом</strong></div>
+                                <div><span>5 мл</span><strong>150 сом</strong></div>
+                                <div><span>3 мл</span><strong>100 сом</strong></div>
+                            </div>
+
+                            <label class="volume-label" for="volume-brun">ВЫБЕРИ ОБЪЁМ</label>
+                            <select class="volume-select" id="volume-brun">
+                                <option value="Весь флакон — 2000 сом">Весь флакон — 2000 сом</option>
+                                <option value="10 мл — 250 сом">10 мл — 250 сом</option>
+                                <option value="5 мл — 150 сом">5 мл — 150 сом</option>
+                                <option value="3 мл — 100 сом">3 мл — 100 сом</option>
+                            </select>
+
+                            <button class="order-button perfume-order"
+                                data-name="Liquid Brun"
+                                data-select="volume-brun">
+                                ЗАКАЗАТЬ ↗
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <div class="slider-hint">← ПРОКРУЧИВАЙ, ЧТОБЫ УВИДЕТЬ ТОВАРЫ →</div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section">
+            <div class="about-number">03 / ABOUT US</div>
+            <div class="about-content">
+                <span>YOUR STYLE. YOUR CHOICE.</span>
+                <h2>СТИЛЬ — ЭТО<br><i>ТВОЯ ИНДИВИДУАЛЬНОСТЬ.</i></h2>
+                <p>
+                    MAMUTKA SHOP — место, где встречаются стиль,
+                    аксессуары и любимые ароматы.
+                </p>
+            </div>
+            <div class="about-decoration">M</div>
+        </section>
+
+        <!-- DELIVERY -->
+        <section class="delivery-section">
+            <div class="section-number">04 / DELIVERY</div>
+            <h2>ДОСТАВКА<span>.</span></h2>
+            <p>Самовывоз или вызов доставки на вас.</p>
+        </section>
+
+        <!-- CONTACTS -->
+        <section class="contacts-section" id="contacts">
+            <div class="section-number">05 / CONTACTS</div>
+            <h2>СВЯЗАТЬСЯ<span>.</span></h2>
+
+            <div class="contact-links">
+                <a href="https://t.me/hhtcZunx" target="_blank">
+                    <span>TELEGRAM</span>
+                    <strong>@hhtcZunx ↗</strong>
+                </a>
+
+                <a href="https://www.tiktok.com/@fort._14" target="_blank">
+                    <span>TIKTOK</span>
+                    <strong>@fort._14 ↗</strong>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#" class="footer-logo">MAMUTKA <span>SHOP.</span></a>
+        <p>© 2026 MAMUTKA SHOP. ALL RIGHTS RESERVED.</p>
+        <a href="#home" class="back-top">НАВЕРХ ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
